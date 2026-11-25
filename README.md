@@ -1,4 +1,4 @@
-# Estatística Multivariada — Data Platform, Analytics, BI & ML
+# Estatística Multivariada — Data Platform, Analytics, BI & ML\n\n**Dashboard:** https://iamdatagabs.github.io/EstatMultivariada/docs/ · **Portfólio:** https://iamdatagabs.github.io/iamdatagabs/portfolio/
 
 Laboratório reprodutível de Engenharia de Dados e Estatística Multivariada. O repositório preserva os materiais didáticos originais em R e os dados de origem, enquanto adiciona uma plataforma de ingestão, qualidade, armazenamento analítico, modelagem dimensional, análise exploratória e experimentação supervisionada configurável.
 
